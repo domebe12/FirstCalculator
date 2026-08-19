@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1W-CYGpwBYkn8CquXiB5tupmxpP9HY3_4
 """
 
-# calculator.py
+#Dome calculator.py
 a = float(input("Number A: "))
 b = float(input("Number B: "))
 print("1. Add")
